@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100 min-h-screen flex items-center justify-center">
+    <div class="bg-white p-8 rounded-lg shadow-lg max-w-md w-full">
+        <h1 class="text-3xl font-bold text-gray-800 mb-4 text-center">Welcome</h1>
+        <p class="text-gray-600 mb-6 text-center">
+            This is a simple page created with HTML and Tailwind CSS.
+            Feel free to explore and interact with the elements below.
+        </p>
+        <div class="text-center">
+            <button onclick="showAlert()"
+                class="bg-blue-500 hover:bg-blue-600 text-white font-semibold py-2 px-4 rounded-lg transition-colors duration-200">
+                Click here
+            </button>
+        </div>
+    </div>
+
+    <script>
+        function showAlert() {
+            alert('Hello! You clicked the button!');
+        }
+    </script>
+</body>
+
+</html>
